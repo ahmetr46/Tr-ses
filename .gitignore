@@ -1,0 +1,13 @@
+# çalışma ve çıktı (her iş üzerine yazar)
+is/
+cikti/
+film/out/
+film/public/*.wav
+# ortamlar
+.venv/
+.venv-ses/
+film/node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
